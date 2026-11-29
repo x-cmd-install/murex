@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,929 · **Forks**: 44 · **Open issues**: 465 · **Contributors**: 16
+- **Stars**: 1,928 · **Forks**: 44 · **Open issues**: 465 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 1 | 1 | 0 | 2 | 2 |
-| last60d | 2026-09-29 | 4 | 6 | 1 | 4 | 2 | 21 |
-| 90d | 2026-08-30 | 4 | 6 | 1 | 4 | 2 | 21 |
-| last180d | 2026-06-01 | 4 | 11 | 1 | 5 | 3 | 39 |
-| 360d | 2025-12-03 | 5 | 27 | 1 | 9 | 8 | 70 |
-| last720d | 2024-12-08 | 9 | 45 | 1 | 23 | 18 | 439 |
+| 30d | 2026-10-30 | 2 | 1 | 1 | 0 | 2 | 2 |
+| last60d | 2026-09-30 | 4 | 6 | 1 | 4 | 2 | 21 |
+| 90d | 2026-08-31 | 4 | 6 | 1 | 4 | 2 | 21 |
+| last180d | 2026-06-02 | 4 | 11 | 1 | 5 | 3 | 39 |
+| 360d | 2025-12-04 | 5 | 27 | 1 | 9 | 7 | 69 |
+| last720d | 2024-12-09 | 9 | 45 | 1 | 23 | 18 | 439 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for murex lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:35:22Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:46:31Z._
