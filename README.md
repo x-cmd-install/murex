@@ -24,6 +24,16 @@ Total: **104,855** lines of code across **1357** files in the top 5 languages.
 | Css | 332 | 0 | 52 | 1 |
 | TypeScript | 226 | 77 | 28 | 4 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/lmorg/murex>
@@ -47,12 +57,12 @@ Total: **104,855** lines of code across **1357** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 1 | 1 | 0 | 2 | 2 |
-| last60d | 2026-10-05 | 4 | 6 | 1 | 4 | 2 | 21 |
-| 90d | 2026-09-05 | 4 | 6 | 1 | 4 | 2 | 21 |
-| last180d | 2026-06-07 | 4 | 11 | 1 | 5 | 3 | 39 |
-| 360d | 2025-12-09 | 5 | 27 | 1 | 9 | 7 | 69 |
-| last720d | 2024-12-14 | 8 | 43 | 1 | 23 | 18 | 431 |
+| 30d | 2026-11-05 | 1 | 1 | 1 | 0 | 2 | 2 |
+| last60d | 2026-10-06 | 4 | 6 | 1 | 4 | 2 | 21 |
+| 90d | 2026-09-06 | 4 | 6 | 1 | 4 | 2 | 21 |
+| last180d | 2026-06-08 | 4 | 11 | 1 | 5 | 3 | 39 |
+| 360d | 2025-12-10 | 5 | 26 | 1 | 9 | 7 | 69 |
+| last720d | 2024-12-15 | 8 | 43 | 1 | 23 | 18 | 431 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for murex lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:47:11Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:02:01Z._
