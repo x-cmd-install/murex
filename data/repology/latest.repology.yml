@@ -1,36 +1,18 @@
-- repo: nix_stable_24_11
+- repo: homebrew
   srcname: murex
   visiblename: murex
-  version: 6.3.4225
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Bash-like shell designed for greater command-line productivity and safer scripts
+- repo: nix_stable_26_05
+  srcname: murex
+  visiblename: murex
+  version: 7.2.1001
   origversion: null
   status: outdated
   summary: Bash-like shell and scripting environment with advanced features designed for safety and productivity
   maintainers:
-    - 7rat13@gmail.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_05
-  srcname: murex
-  visiblename: murex
-  version: 6.4.2063
-  origversion: null
-  status: outdated
-  summary: Bash-like shell and scripting environment with advanced features designed for safety and productivity
-  maintainers:
-    - 7rat13@gmail.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_11
-  srcname: murex
-  visiblename: murex
-  version: 7.0.2107
-  origversion: null
-  status: outdated
-  summary: Bash-like shell and scripting environment with advanced features designed for safety and productivity
-  maintainers:
-    - 7rat13@gmail.com
     - supra4keanu@hotmail.com
   licenses:
     - GPL-2.0-only
@@ -74,6 +56,32 @@
   licenses:
     - GPL-2.0-only
 - repo: alpine_3_24
+  subrepo: community
+  srcname: murex
+  binname: murex-doc
+  visiblename: murex-doc
+  version: 7.2.1001
+  origversion: 7.2.1001-r5
+  status: outdated
+  summary: Intuitive, typed and content aware shell (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: community
+  srcname: murex
+  binname: murex
+  visiblename: murex
+  version: 7.2.1001
+  origversion: 7.2.1001-r5
+  status: outdated
+  summary: Intuitive, typed and content aware shell
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-only
+- repo: alpine_3_25
   subrepo: community
   srcname: murex
   binname: murex-doc
@@ -143,13 +151,6 @@
   origversion: null
   status: newest
   summary: Bash-like shell designed for greater command-line productivity and safer scripts
-- repo: homebrew
-  srcname: murex
-  visiblename: murex
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Bash-like shell designed for greater command-line productivity and safer scripts
 - repo: macports
   srcname: shells/murex
   binname: murex
@@ -176,12 +177,48 @@
     - supra4keanu@hotmail.com
   licenses:
     - GPL-2.0
-- repo: nix_stable_26_05
+- repo: nix_stable_24_11
   srcname: murex
   visiblename: murex
-  version: 7.2.1001
+  version: 6.3.4225
   origversion: null
   status: outdated
+  summary: Bash-like shell and scripting environment with advanced features designed for safety and productivity
+  maintainers:
+    - 7rat13@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_25_05
+  srcname: murex
+  visiblename: murex
+  version: 6.4.2063
+  origversion: null
+  status: outdated
+  summary: Bash-like shell and scripting environment with advanced features designed for safety and productivity
+  maintainers:
+    - 7rat13@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_25_11
+  srcname: murex
+  visiblename: murex
+  version: 7.0.2107
+  origversion: null
+  status: outdated
+  summary: Bash-like shell and scripting environment with advanced features designed for safety and productivity
+  maintainers:
+    - 7rat13@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_26_11
+  srcname: murex
+  visiblename: murex
+  version: 7.4.2002
+  origversion: null
+  status: newest
   summary: Bash-like shell and scripting environment with advanced features designed for safety and productivity
   maintainers:
     - supra4keanu@hotmail.com
