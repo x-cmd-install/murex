@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,931 · **Forks**: 44 · **Open issues**: 465 · **Contributors**: 16
+- **Stars**: 1,932 · **Forks**: 44 · **Open issues**: 465 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -57,12 +57,22 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last60d | 2026-10-13 | 2 | 5 | 1 | 3 | 2 | 13 |
-| 90d | 2026-09-13 | 4 | 6 | 1 | 4 | 2 | 21 |
-| last180d | 2026-06-15 | 4 | 10 | 1 | 4 | 3 | 38 |
-| 360d | 2025-12-17 | 5 | 26 | 1 | 9 | 7 | 69 |
-| last720d | 2024-12-22 | 8 | 43 | 1 | 22 | 18 | 424 |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-14 | 2 | 2 | 1 | 1 | 2 | 9 |
+| 90d | 2026-09-14 | 4 | 6 | 1 | 4 | 2 | 21 |
+| last180d | 2026-06-16 | 4 | 10 | 1 | 4 | 3 | 34 |
+| 360d | 2025-12-18 | 5 | 26 | 1 | 9 | 7 | 64 |
+| last720d | 2024-12-23 | 8 | 43 | 1 | 21 | 18 | 424 |
+
+## Distribution status
+
+Reported by **22** distros on [repology.org](https://repology.org/project/murex). **9** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `7.4.2002` | ✅ latest |
+| Nix unstable | `7.4.2002` | ✅ latest |
+| Alpine edge | `7.4.2002` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for murex lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:13:54Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:07:01Z._
