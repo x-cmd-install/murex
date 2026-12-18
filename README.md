@@ -24,6 +24,16 @@ Total: **104,855** lines of code across **1357** files in the top 5 languages.
 | Css | 332 | 0 | 52 | 1 |
 | TypeScript | 226 | 77 | 28 | 4 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/lmorg/murex>
@@ -37,7 +47,7 @@ Total: **104,855** lines of code across **1357** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,932 · **Forks**: 44 · **Open issues**: 465 · **Contributors**: 16
+- **Stars**: 1,933 · **Forks**: 44 · **Open issues**: 465 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **104,855** lines of code across **1357** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-18 | 2 | 2 | 1 | 1 | 2 | 9 |
-| 90d | 2026-09-18 | 4 | 6 | 1 | 4 | 2 | 21 |
-| last180d | 2026-06-20 | 4 | 10 | 1 | 4 | 3 | 34 |
-| 360d | 2025-12-22 | 5 | 21 | 1 | 8 | 7 | 64 |
-| last720d | 2024-12-27 | 8 | 42 | 1 | 21 | 18 | 421 |
+| 30d | 2026-11-18 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-19 | 2 | 2 | 1 | 1 | 2 | 9 |
+| 90d | 2026-09-19 | 4 | 6 | 1 | 4 | 2 | 21 |
+| last180d | 2026-06-21 | 4 | 10 | 1 | 4 | 3 | 34 |
+| 360d | 2025-12-23 | 5 | 21 | 1 | 8 | 7 | 64 |
+| last720d | 2024-12-28 | 8 | 42 | 1 | 21 | 18 | 421 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for murex lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:32:06Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:13:20Z._
