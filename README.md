@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-26 | 2 | 1 | 1 | 0 | 2 | 3 |
-| 90d | 2026-09-26 | 4 | 6 | 1 | 4 | 2 | 21 |
-| last180d | 2026-06-28 | 4 | 10 | 1 | 4 | 3 | 32 |
-| 360d | 2025-12-30 | 5 | 21 | 1 | 8 | 7 | 64 |
-| last720d | 2025-01-04 | 8 | 42 | 1 | 21 | 18 | 420 |
+| 30d | 2026-11-26 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-27 | 2 | 1 | 1 | 0 | 2 | 3 |
+| 90d | 2026-09-27 | 4 | 6 | 1 | 4 | 2 | 21 |
+| last180d | 2026-06-29 | 4 | 10 | 1 | 4 | 3 | 32 |
+| 360d | 2025-12-31 | 5 | 21 | 1 | 8 | 7 | 64 |
+| last720d | 2025-01-05 | 8 | 42 | 1 | 21 | 18 | 420 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for murex lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:02:05Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:45:41Z._
